@@ -1,0 +1,15 @@
+
+Tablas   Funciones
+
+Marca	Guardar marcas con país y logo
+
+Producto	Guardar productos con detalles y relación a marca
+
+Usuario	Control de acceso y roles
+
+Inventario 	Historial de cambios en stock/precio
+
+Categoria	Clasificación de productos (opcional)
+
+Producto Categoria	Relación N:M entre productos y categorías
+

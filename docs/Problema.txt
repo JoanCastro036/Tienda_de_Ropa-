@@ -1,0 +1,13 @@
+Cliente: Boutique "Estilo Único"
+Usuario: Gerente de Tienda
+
+"Vendemos ropa de varias marcas y el inventario es un caos. Tenemos Nike, Adidas, Zara, y otras más. Cada marca tiene varios productos pero no sabemos rápido qué productos son de qué marca o cuántos productos tiene cada marca.
+De cada marca guardamos: el nombre, de qué país es, y una imagen del logo. De cada producto necesitamos: nombre del producto, descripción, la talla, el color, precio, cuántas unidades tenemos, y si está disponible, agotado o descontinuado.
+Quiero ver las marcas y cuando selecciono una marca, ver todos sus productos. Agregar productos nuevos eligiendo la marca. Cuando agregamos un producto, la fecha debería ponerse sola.
+Corregir si hay errores en precio o stock. Los productos descontinuados mi socio dice que no los borremos por temas de inventario. Reviso stock desde el celular en bodega."
+
+Lo que debe funcionar:
+Gestionar la información completa según lo descrito
+Ver listados y detalles
+Crear y editar registros
+Interfaz responsive
